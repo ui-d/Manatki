@@ -16,6 +16,7 @@ export type LandingCta =
   | "github-hero"
   | "github-header"
   | "github-footer"
+  | "github-faq"
   | "self-host";
 
 export function trackLandingCta(cta: LandingCta): void {
