@@ -764,7 +764,7 @@ function ImageSelectionOutline({
           width: rect.width + pad * 2,
           height: rect.height + pad * 2,
           pointerEvents: "none",
-          border: "2px solid #609FF8",
+          border: "2px solid hsl(var(--canvas-accent))",
           borderRadius: 2,
         }}
       />
@@ -784,11 +784,11 @@ function ElementSelectionOutline({
   const pad = 2;
   const handle = 7;
   const handleClass =
-    "absolute size-[7px] touch-none rounded-sm border border-background bg-[#609FF8] shadow-sm";
+    "absolute size-[7px] touch-none rounded-sm border border-background bg-canvas-accent shadow-sm";
   const edgeHandleClass =
     "absolute flex touch-none items-center justify-center bg-transparent p-0";
   const edgeBarClass =
-    "rounded-sm border border-background bg-[#609FF8] shadow-sm";
+    "rounded-sm border border-background bg-canvas-accent shadow-sm";
   return (
     <SelectionOverlayPortal viewportRect={viewportRect} zIndex={51}>
       <div
@@ -800,7 +800,7 @@ function ElementSelectionOutline({
           width: rect.width + pad * 2,
           height: rect.height + pad * 2,
           pointerEvents: "none",
-          border: "1.5px solid #609FF8",
+          border: "1.5px solid hsl(var(--canvas-accent))",
           borderRadius: 3,
           boxShadow: "0 0 0 1px rgba(96, 159, 248, 0.2)",
         }}
@@ -945,7 +945,7 @@ function MultiSelectOutline({
           width: rect.width + pad * 2,
           height: rect.height + pad * 2,
           pointerEvents: "none",
-          border: "2px solid #609FF8",
+          border: "2px solid hsl(var(--canvas-accent))",
           borderRadius: 2,
           boxShadow: "0 0 0 1px rgba(96, 159, 248, 0.25)",
         }}
@@ -973,7 +973,7 @@ function MarqueeRect({
           height: rect.h,
           pointerEvents: "none",
           background: "rgba(96, 159, 248, 0.12)",
-          border: "1px solid #609FF8",
+          border: "1px solid hsl(var(--canvas-accent))",
           borderRadius: 1,
         }}
       />

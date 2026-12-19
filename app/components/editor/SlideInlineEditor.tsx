@@ -457,7 +457,7 @@ export function SlideInlineEditor({
 
   return (
     <div
-      className={`w-full rounded-lg overflow-hidden relative shadow-2xl shadow-black/40 ring-2 ring-[#609FF8] ${bgClass}`}
+      className={`w-full rounded-lg overflow-hidden relative shadow-2xl shadow-black/40 ring-2 ring-brand ${bgClass}`}
       style={{
         ...bgStyle,
         aspectRatio: `${dims.width} / ${dims.height}`,

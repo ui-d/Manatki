@@ -358,7 +358,7 @@ export function SlideBubbleMenu({ editor, onComment }: SlideBubbleMenuProps) {
             />
             <button
               onClick={handleSetLink}
-              className="text-xs text-[#609FF8] hover:text-[#7AB2FA] font-medium"
+              className="text-xs text-brand hover:text-brand-hover font-medium"
             >
               {t("slideTextMenu.apply")}
             </button>

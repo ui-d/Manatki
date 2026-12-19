@@ -590,7 +590,7 @@ export default function PresentationView({
         {/* Progress bar */}
         <div className="h-0.5 bg-white/10">
           <div
-            className="h-full bg-[#609FF8]"
+            className="h-full bg-canvas-accent"
             style={{
               transform: `scaleX(${(currentIndex + 1) / safeSlides.length})`,
               transformOrigin: "left",

@@ -156,13 +156,13 @@ export default function LogoSearchPanel({
                   if (e.key === "Enter") handleSearch();
                 }}
                 placeholder={t("raw.searchCompanyPlaceholder")}
-                className="w-full pl-8 pr-3 py-1.5 bg-muted border border-border rounded-lg text-sm text-foreground placeholder:text-muted-foreground/70 outline-none focus:border-[#609FF8]/50"
+                className="w-full pl-8 pr-3 py-1.5 bg-muted border border-border rounded-lg text-sm text-foreground placeholder:text-muted-foreground/70 outline-none focus:border-brand/50"
               />
             </div>
             <button
               onClick={handleSearch}
               disabled={loading || !query.trim()}
-              className="px-3 py-1.5 rounded-lg bg-[#609FF8] hover:bg-[#7AB2FA] disabled:opacity-50 text-black text-xs font-medium transition-colors"
+              className="px-3 py-1.5 rounded-lg bg-brand hover:bg-brand-hover disabled:opacity-50 text-brand-foreground text-xs font-medium transition-colors"
             >
               {loading ? (
                 <IconLoader2 className="w-3.5 h-3.5 animate-spin" />
@@ -200,7 +200,7 @@ export default function LogoSearchPanel({
               <button
                 key={r.domain}
                 onClick={() => setSelectedDomain(r.domain)}
-                className="w-full flex items-center gap-3 p-2.5 rounded-lg border border-border bg-muted hover:ring-2 hover:ring-[#609FF8]/50 transition-all text-left"
+                className="w-full flex items-center gap-3 p-2.5 rounded-lg border border-border bg-muted hover:ring-2 hover:ring-brand/50 transition-all text-left"
               >
                 <LogoPreview
                   src={`https://cdn.brandfetch.io/${r.domain}/icon.png`}
@@ -236,7 +236,7 @@ export default function LogoSearchPanel({
                     <button
                       key={v.label}
                       onClick={() => handleSelect(v.url)}
-                      className="flex flex-col items-center gap-1.5 p-2 rounded-lg border border-border hover:ring-2 hover:ring-[#609FF8]/50 transition-all"
+                      className="flex flex-col items-center gap-1.5 p-2 rounded-lg border border-border hover:ring-2 hover:ring-brand/50 transition-all"
                       style={{ backgroundColor: v.bg }}
                     >
                       <div

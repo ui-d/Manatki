@@ -20,88 +20,113 @@ button[title="Open agent sidebar"] {
   display: none !important;
 }
 
+/* Workspace theme. The palette follows the marketing home page: ink navy
+   surfaces with the yellow call-to-action as primary in the default dark
+   theme ("Ink"), and white surfaces with cobalt as primary in the light theme
+   ("Paper"). `--brand` is the accent for selection, focus and links in app
+   chrome; slide content keeps its own colors and design systems. */
 :root {
-  --background: 0 0% 13%;
-  --foreground: 0 0% 93%;
+  --background: 238 26% 11%;
+  --foreground: 60 30% 96%;
 
-  --card: 0 0% 15%;
-  --card-foreground: 0 0% 93%;
+  --card: 238 24% 14%;
+  --card-foreground: 60 30% 96%;
 
-  --popover: 0 0% 15%;
-  --popover-foreground: 0 0% 93%;
+  --popover: 238 24% 14%;
+  --popover-foreground: 60 30% 96%;
 
-  --primary: 0 0% 75%;
-  --primary-foreground: 0 0% 10%;
+  --primary: 67 100% 73%;
+  --primary-foreground: 240 28% 10%;
 
-  --secondary: 0 0% 18%;
-  --secondary-foreground: 0 0% 93%;
+  --secondary: 238 22% 18%;
+  --secondary-foreground: 60 30% 96%;
 
-  --muted: 0 0% 16%;
-  --muted-foreground: 0 0% 55%;
+  --muted: 238 22% 16%;
+  --muted-foreground: 232 22% 68%;
 
-  --accent: 0 0% 18%;
-  --accent-foreground: 0 0% 93%;
+  --accent: 234 40% 22%;
+  --accent-foreground: 60 30% 96%;
 
   --destructive: 0 91% 71%;
   --destructive-foreground: 0 0% 100%;
 
-  --border: 0 0% 24%;
-  --input: 0 0% 24%;
-  --ring: 0 0% 50%;
+  --border: 236 24% 24%;
+  --input: 236 24% 24%;
+  --ring: 231 100% 78%;
 
-  --radius: 0.5rem;
+  --radius: 0.75rem;
 
-  --surface: 0 0% 10%;
-  --surface-hover: 0 0% 15%;
-  --sidebar-background: 0 0% 10%;
-  --sidebar-foreground: 0 0% 55%;
-  --sidebar-primary: 0 0% 75%;
-  --sidebar-primary-foreground: 0 0% 10%;
-  --sidebar-accent: 0 0% 16%;
-  --sidebar-accent-foreground: 0 0% 93%;
-  --sidebar-border: 0 0% 20%;
-  --sidebar-ring: 0 0% 50%;
+  --brand: 231 100% 78%;
+  --brand-hover: 231 100% 85%;
+  --brand-foreground: 240 28% 10%;
+
+  /* Selection outlines drawn on top of a slide. Slides can be any color in
+     either theme, so this is one mid-tone cobalt that reads on both black and
+     white rather than a per-theme value. */
+  --canvas-accent: 232 100% 68%;
+
+  --surface: 240 28% 8%;
+  --surface-hover: 238 24% 14%;
+  --sidebar-background: 240 28% 8%;
+  --sidebar-foreground: 232 22% 68%;
+  --sidebar-primary: 67 100% 73%;
+  --sidebar-primary-foreground: 240 28% 10%;
+  --sidebar-accent: 234 45% 20%;
+  --sidebar-accent-foreground: 60 30% 96%;
+  --sidebar-border: 236 24% 18%;
+  --sidebar-ring: 231 100% 78%;
 }
 
 .light {
   --background: 0 0% 100%;
-  --foreground: 0 0% 10%;
+  --foreground: 240 28% 10%;
 
   --card: 0 0% 100%;
-  --card-foreground: 0 0% 10%;
+  --card-foreground: 240 28% 10%;
 
   --popover: 0 0% 100%;
-  --popover-foreground: 0 0% 10%;
+  --popover-foreground: 240 28% 10%;
 
-  --primary: 0 0% 10%;
+  --primary: 233 78% 52%;
   --primary-foreground: 0 0% 100%;
 
-  --secondary: 0 0% 96%;
-  --secondary-foreground: 0 0% 10%;
+  --secondary: 231 100% 97%;
+  --secondary-foreground: 240 28% 10%;
 
-  --muted: 0 0% 96%;
-  --muted-foreground: 0 0% 46%;
+  --muted: 231 60% 96%;
+  --muted-foreground: 236 9% 37%;
 
-  --accent: 0 0% 96%;
-  --accent-foreground: 0 0% 10%;
+  --accent: 231 100% 96%;
+  --accent-foreground: 233 78% 40%;
 
-  --destructive: 0 84% 60%;
+  --destructive: 0 84% 55%;
   --destructive-foreground: 0 0% 98%;
 
-  --border: 0 0% 90%;
-  --input: 0 0% 90%;
-  --ring: 0 0% 65%;
+  --border: 232 30% 89%;
+  --input: 232 30% 89%;
+  --ring: 233 78% 52%;
 
-  --surface: 0 0% 96%;
-  --surface-hover: 0 0% 92%;
-  --sidebar-background: 0 0% 97%;
-  --sidebar-foreground: 0 0% 46%;
-  --sidebar-primary: 0 0% 10%;
+  --brand: 233 78% 52%;
+  --brand-hover: 233 78% 44%;
+  --brand-foreground: 0 0% 100%;
+
+  --surface: 231 60% 97%;
+  --surface-hover: 231 60% 94%;
+  --sidebar-background: 231 60% 97%;
+  --sidebar-foreground: 236 9% 37%;
+  --sidebar-primary: 233 78% 52%;
   --sidebar-primary-foreground: 0 0% 100%;
-  --sidebar-accent: 0 0% 96%;
-  --sidebar-accent-foreground: 0 0% 10%;
-  --sidebar-border: 0 0% 90%;
-  --sidebar-ring: 0 0% 65%;
+  --sidebar-accent: 231 100% 93%;
+  --sidebar-accent-foreground: 233 78% 40%;
+  --sidebar-border: 232 30% 89%;
+  --sidebar-ring: 233 78% 52%;
+}
+
+@theme inline {
+  --color-brand: hsl(var(--brand));
+  --color-brand-hover: hsl(var(--brand-hover));
+  --color-brand-foreground: hsl(var(--brand-foreground));
+  --color-canvas-accent: hsl(var(--canvas-accent));
 }
 
 /* Slides keeps the shared visual inspector behavior, but the dock needs the
@@ -358,13 +383,13 @@ button[title="Open agent sidebar"] {
 /* Per-element inline text editing — highlight the text leaf that is
    currently being edited so the user can see which block is active. */
 .slide-content [data-editing-block="true"] {
-  outline: 2px solid #609ff8;
+  outline: 2px solid hsl(var(--canvas-accent));
   outline-offset: 4px;
   border-radius: 2px;
   cursor: text;
 }
 .slide-content [data-editing-block="true"]:focus {
-  outline: 2px solid #609ff8;
+  outline: 2px solid hsl(var(--canvas-accent));
 }
 /* Subtle hover highlight on editable text leaves to hint clickability.
    Scoped to `[data-editable]` so read-only decks don't show an outline that
@@ -1093,7 +1118,7 @@ button[title="Open agent sidebar"] {
 .slide-tiptap-editor {
   font-family: "Poppins", sans-serif;
   color: rgba(255, 255, 255, 0.9);
-  caret-color: #609ff8;
+  caret-color: hsl(var(--brand));
   outline: none;
   cursor: text;
 }

@@ -1,4 +1,3 @@
-import { appPath } from "@agent-native/core/client/api-path";
 import { DevDatabaseLink } from "@agent-native/core/client/db-admin";
 import { useT } from "@agent-native/core/client/i18n";
 import { openCommandMenu } from "@agent-native/core/client/navigation";
@@ -21,6 +20,8 @@ import {
   TooltipTrigger,
 } from "@/components/ui/tooltip";
 import { cn } from "@/lib/utils";
+
+import { BrandMark } from "./BrandMark";
 
 const navItems = [
   { icon: IconStack2, labelKey: "navigation.decks", href: "/decks" },
@@ -163,12 +164,7 @@ export function Sidebar({ collapsed, onToggleCollapsed }: SidebarProps) {
     <aside className="flex h-full w-56 min-w-0 shrink-0 flex-col overflow-hidden border-e border-border bg-sidebar text-sidebar-foreground transition-[width] duration-200 ease-out">
       <div className="flex h-12 shrink-0 items-center justify-between border-b border-border px-4">
         <div className="flex items-center gap-2">
-          <img
-            src={appPath("/manatki-icon.svg")}
-            alt=""
-            aria-hidden="true"
-            className="block h-4 w-auto"
-          />
+          <BrandMark className="block h-[18px] w-[18px] -rotate-[8deg] text-primary" />
           <span className="text-sm font-semibold tracking-tight">
             {t("navigation.brand")}
           </span>
