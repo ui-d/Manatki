@@ -38,7 +38,7 @@ export function useStudioHref(): StudioTarget {
 
   return session
     ? { href: STUDIO_PATH, label: "Open the studio", signInHref: null }
-    : { href: signInHref, label: "Sign up with GitHub", signInHref };
+    : { href: signInHref, label: "Get started free", signInHref };
 }
 
 /**

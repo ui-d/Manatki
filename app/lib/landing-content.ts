@@ -186,7 +186,7 @@ export const LOCAL_SETUP = ["pnpm install", "pnpm dev"] as const;
 
 export const FINAL_CTA = {
   title: "Free, no card, ever.",
-  body: "Sign up with GitHub and start with a prompt — or clone the repo and run it on your own infrastructure.",
+  body: "Sign up and start with a prompt — or clone the repo and run it on your own infrastructure.",
   secondaryLabel: "or self-host it",
 } as const;
 

@@ -124,7 +124,7 @@ export const PRESENTATIONS_PAGE = {
   } satisfies SectionCopy,
   cta: {
     title: "Talk your next deck into existence.",
-    body: "Sign up with GitHub, paste the memo, and watch the outline appear — free, on your own OpenAI key.",
+    body: "Sign up, paste the memo, and watch the outline appear — free, on your own OpenAI key.",
     secondaryLabel: "or self-host it",
   },
 } as const;
