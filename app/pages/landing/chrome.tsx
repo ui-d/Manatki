@@ -96,13 +96,13 @@ function SiteHeader({ studio }: { studio: StudioTarget }) {
       <div className="mx-auto flex max-w-6xl items-center gap-6 px-6 py-5">
         <a
           href="/"
-          className="landing-display flex items-center gap-2.5 text-[15px] font-bold uppercase tracking-[0.2em]"
+          className="landing-display flex items-center gap-2 text-[22px]"
         >
           <img
             src={appPath("/manatki-icon.svg")}
             alt=""
             aria-hidden="true"
-            className="block h-5 w-auto"
+            className="block h-7 w-auto"
           />
           Manatki
         </a>
@@ -181,7 +181,7 @@ function SiteFooter({ studio }: { studio: StudioTarget }) {
     <footer className="border-t border-[var(--landing-line)]">
       <div className="mx-auto flex max-w-6xl flex-col gap-6 px-6 py-12 sm:flex-row sm:items-center">
         <div>
-          <p className="landing-display flex items-center gap-3 text-[15px] font-bold uppercase tracking-[0.2em]">
+          <p className="landing-display flex items-center gap-2 text-[20px]">
             Manatki
             <PixelSuitcase scale={2} />
           </p>
