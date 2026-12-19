@@ -83,7 +83,7 @@ export default function ImageOverlay({
         }}
         className="image-overlay-btn"
       >
-        <IconPhoto className="w-3.5 h-3.5 text-[#609FF8]" />
+        <IconPhoto className="w-3.5 h-3.5 text-brand" />
         Generate
       </button>
       <button

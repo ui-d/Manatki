@@ -347,8 +347,8 @@ function EmptyState({ onCreateNew }: { onCreateNew: () => void }) {
   const t = useT();
   return (
     <div className="flex flex-col items-center justify-center min-h-[60vh] text-center">
-      <div className="w-16 h-16 rounded-2xl bg-gradient-to-br from-[#609FF8]/20 to-[#4080E0]/20 border border-[#609FF8]/20 flex items-center justify-center mb-6">
-        <IconPalette className="w-7 h-7 text-[#609FF8]" />
+      <div className="w-16 h-16 rounded-2xl bg-gradient-to-br from-brand/20 to-brand-hover/20 border border-brand/20 flex items-center justify-center mb-6">
+        <IconPalette className="w-7 h-7 text-brand" />
       </div>
       <h2 className="text-xl font-semibold text-foreground mb-2">
         {t("designSystems.emptyTitle")}

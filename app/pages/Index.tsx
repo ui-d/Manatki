@@ -921,7 +921,7 @@ export default function Index() {
                     pendingProjectKindRef.current = kind;
                   }}
                 >
-                  <Icon className="h-4 w-4 shrink-0 text-[#609FF8]" />
+                  <Icon className="h-4 w-4 shrink-0 text-brand" />
                   <span className="flex flex-col gap-0.5">
                     <span className="text-sm leading-none">{t(labelKey)}</span>
                     <span className="text-[11px] leading-none text-muted-foreground">
@@ -1167,7 +1167,7 @@ export default function Index() {
             value={templateBrief}
             onChange={(e) => setTemplateBrief(e.target.value)}
             placeholder={t("home.templateBriefPlaceholder")}
-            className="h-24 w-full resize-none rounded-lg border border-border bg-muted px-3 py-2 text-sm text-foreground outline-none placeholder:text-muted-foreground/70 focus:border-[#609FF8]/50"
+            className="h-24 w-full resize-none rounded-lg border border-border bg-muted px-3 py-2 text-sm text-foreground outline-none placeholder:text-muted-foreground/70 focus:border-brand/50"
             onKeyDown={(e) => {
               if (e.key === "Enter" && (e.metaKey || e.ctrlKey)) {
                 e.preventDefault();
@@ -1271,7 +1271,7 @@ export default function Index() {
               className={cn(
                 "rounded-md px-2.5 py-1 text-[11px] font-medium border transition-colors",
                 newProjectKind === kindOption
-                  ? "bg-[#609FF8]/15 text-[#609FF8] border-[#609FF8]/30"
+                  ? "bg-brand/15 text-brand border-brand/30"
                   : "text-muted-foreground border-transparent hover:bg-accent/50",
               )}
             >
@@ -1417,8 +1417,8 @@ function EmptyState({
   const t = useT();
   return (
     <div className="flex flex-col items-center justify-center min-h-[60vh] text-center">
-      <div className="w-16 h-16 rounded-2xl bg-gradient-to-br from-[#609FF8]/20 to-[#4080E0]/20 border border-[#609FF8]/20 flex items-center justify-center mb-6">
-        <IconStack2 className="w-7 h-7 text-[#609FF8]" />
+      <div className="w-16 h-16 rounded-2xl bg-gradient-to-br from-brand/20 to-brand-hover/20 border border-brand/20 flex items-center justify-center mb-6">
+        <IconStack2 className="w-7 h-7 text-brand" />
       </div>
       <h2 className="text-xl font-semibold text-foreground mb-2">
         {t("home.emptyTitle")}

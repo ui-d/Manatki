@@ -558,7 +558,7 @@ export default function EditorToolbar({
                   onClick={() => handleLayoutSelect(opt.value)}
                   className={`flex items-center gap-2 w-full px-3 py-1.5 text-xs transition-colors ${
                     currentSlide.layout === opt.value
-                      ? "text-[#609FF8] bg-accent/50"
+                      ? "text-brand bg-accent/50"
                       : "text-muted-foreground hover:text-foreground hover:bg-accent/50"
                   }`}
                 >
@@ -582,7 +582,7 @@ export default function EditorToolbar({
                       }}
                       className={`w-10 h-7 rounded-md border transition-all ${bg} ${
                         currentSlide.background === bg
-                          ? "border-[#609FF8] ring-1 ring-[#609FF8]/30"
+                          ? "border-brand ring-1 ring-brand/30"
                           : "border-border hover:border-foreground/20"
                       }`}
                     />
@@ -590,7 +590,7 @@ export default function EditorToolbar({
                   <label
                     className={`relative w-10 h-7 rounded-md border cursor-pointer overflow-hidden transition-all ${
                       isCustomBackground
-                        ? "border-[#609FF8] ring-1 ring-[#609FF8]/30"
+                        ? "border-brand ring-1 ring-brand/30"
                         : "border-border hover:border-foreground/20"
                     }`}
                     style={{
@@ -748,7 +748,7 @@ graph TD
                         onClick={() => onUpdateSlide!({ transition })}
                         className={`px-1.5 py-1 rounded text-[10px] font-medium capitalize border ${
                           active
-                            ? "bg-[#609FF8]/20 text-[#609FF8] border-[#609FF8]/30"
+                            ? "bg-brand/20 text-brand border-brand/30"
                             : "text-muted-foreground hover:text-foreground/70 hover:bg-accent/50 border-transparent"
                         }`}
                       >
@@ -789,7 +789,7 @@ graph TD
                               onClick={() => onSetAspectRatio(r)}
                               className={`px-1.5 py-1 rounded text-[10px] font-medium border ${
                                 active
-                                  ? "bg-[#609FF8]/20 text-[#609FF8] border-[#609FF8]/30"
+                                  ? "bg-brand/20 text-brand border-brand/30"
                                   : "text-white/40 hover:text-white/70 hover:bg-white/[0.04] border-transparent"
                               }`}
                             >
@@ -861,7 +861,7 @@ graph TD
                   >
                     <IconTool className="w-4 h-4" />
                     {anyToolActive && !toolsOpen && (
-                      <span className="absolute top-1 right-1 w-1.5 h-1.5 rounded-full bg-[#609FF8]" />
+                      <span className="absolute top-1 right-1 w-1.5 h-1.5 rounded-full bg-brand" />
                     )}
                   </button>
                 </DropdownMenuTrigger>
@@ -1040,7 +1040,7 @@ graph TD
             >
               <IconMessage className="w-3.5 h-3.5" />
               {unresolvedCommentCount > 0 && (
-                <span className="absolute -top-0.5 -right-0.5 w-3.5 h-3.5 rounded-full bg-[#609FF8] text-[8px] font-bold text-black flex items-center justify-center leading-none">
+                <span className="absolute -top-0.5 -right-0.5 w-3.5 h-3.5 rounded-full bg-brand text-[8px] font-bold text-brand-foreground flex items-center justify-center leading-none">
                   {unresolvedCommentCount > 9 ? "9+" : unresolvedCommentCount}
                 </span>
               )}
@@ -1281,7 +1281,7 @@ function SlideSizePicker({
                         onClick={() => applyPreset(key)}
                         className={`px-1.5 py-1 rounded text-[10px] font-medium border text-left truncate ${
                           active
-                            ? "bg-[#609FF8]/20 text-[#609FF8] border-[#609FF8]/30"
+                            ? "bg-brand/20 text-brand border-brand/30"
                             : "text-white/40 hover:text-white/70 hover:bg-white/[0.04] border-transparent"
                         }`}
                       >
@@ -1312,7 +1312,7 @@ function SlideSizePicker({
           min={MIN_SLIDE_DIM}
           max={MAX_SLIDE_DIM}
           onChange={(e) => setCustomW(e.target.value)}
-          className="w-14 rounded bg-white/[0.04] border border-white/[0.08] px-1 py-0.5 text-[10px] text-white/70 focus:outline-none focus:border-[#609FF8]/50"
+          className="w-14 rounded bg-white/[0.04] border border-white/[0.08] px-1 py-0.5 text-[10px] text-white/70 focus:outline-none focus:border-brand/50"
           aria-label="Width"
         />
         <span className="text-[10px] text-white/30">×</span>
@@ -1322,7 +1322,7 @@ function SlideSizePicker({
           min={MIN_SLIDE_DIM}
           max={MAX_SLIDE_DIM}
           onChange={(e) => setCustomH(e.target.value)}
-          className="w-14 rounded bg-white/[0.04] border border-white/[0.08] px-1 py-0.5 text-[10px] text-white/70 focus:outline-none focus:border-[#609FF8]/50"
+          className="w-14 rounded bg-white/[0.04] border border-white/[0.08] px-1 py-0.5 text-[10px] text-white/70 focus:outline-none focus:border-brand/50"
           aria-label="Height"
         />
         <button
@@ -1338,7 +1338,7 @@ function SlideSizePicker({
                   max: MAX_SLIDE_DIM,
                 })
           }
-          className="px-1.5 py-0.5 rounded text-[10px] font-medium border border-transparent text-[#609FF8] hover:bg-[#609FF8]/10 disabled:opacity-40 disabled:pointer-events-none"
+          className="px-1.5 py-0.5 rounded text-[10px] font-medium border border-transparent text-brand hover:bg-brand/10 disabled:opacity-40 disabled:pointer-events-none"
         >
           {t("editorToolbar.applyCustomSize")}
         </button>

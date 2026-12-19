@@ -311,7 +311,7 @@ export function AnimationsPanel({
               {unaddedElements.length > 0 && (
                 <button
                   onClick={autoFill}
-                  className="flex items-center gap-0.5 text-[9px] text-[#609FF8]/70 hover:text-[#609FF8]"
+                  className="flex items-center gap-0.5 text-[9px] text-brand/70 hover:text-brand"
                 >
                   {t("animations.autoFill")}
                 </button>

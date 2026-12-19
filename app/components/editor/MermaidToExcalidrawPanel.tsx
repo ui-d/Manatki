@@ -60,7 +60,7 @@ export function MermaidToExcalidrawPanel({
         <button
           onClick={handleConvert}
           disabled={loading}
-          className="flex items-center gap-1.5 px-3 py-1.5 rounded-md bg-[#609FF8] hover:bg-[#7AB2FA] text-black text-xs font-medium disabled:opacity-50"
+          className="flex items-center gap-1.5 px-3 py-1.5 rounded-md bg-brand hover:bg-brand-hover text-brand-foreground text-xs font-medium disabled:opacity-50"
         >
           {loading ? (
             <IconLoader2 className="w-3 h-3 animate-spin" />

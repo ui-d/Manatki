@@ -176,7 +176,7 @@ export default function AssetLibraryPanel({
 
       <div className="px-4 pb-4 space-y-3 overflow-y-auto flex-1">
         {/* Upload */}
-        <label className="flex items-center justify-center gap-2 w-full px-3 py-2 rounded-lg border border-dashed border-border hover:border-[#609FF8]/40 hover:bg-accent cursor-pointer transition-all">
+        <label className="flex items-center justify-center gap-2 w-full px-3 py-2 rounded-lg border border-dashed border-border hover:border-brand/40 hover:bg-accent cursor-pointer transition-all">
           {uploading ? (
             <IconLoader2 className="w-3.5 h-3.5 text-muted-foreground animate-spin" />
           ) : (
@@ -215,7 +215,7 @@ export default function AssetLibraryPanel({
                   onClick={
                     onSelectAsset ? () => handleSelect(asset.url) : undefined
                   }
-                  className={`w-full h-full ${onSelectAsset ? "cursor-pointer hover:ring-2 hover:ring-[#609FF8]/50" : "cursor-default"}`}
+                  className={`w-full h-full ${onSelectAsset ? "cursor-pointer hover:ring-2 hover:ring-brand/50" : "cursor-default"}`}
                 >
                   <img
                     src={asset.url}

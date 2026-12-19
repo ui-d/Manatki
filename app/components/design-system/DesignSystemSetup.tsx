@@ -368,7 +368,7 @@ export function DesignSystemSetup({
       <DialogContent className="sm:max-w-2xl max-h-[85vh] p-0 bg-card border-border">
         <DialogHeader className="px-6 pt-6 pb-0">
           <DialogTitle className="text-foreground flex items-center gap-2">
-            <IconPalette className="w-5 h-5 text-[#609FF8]" />
+            <IconPalette className="w-5 h-5 text-brand" />
             {editingId
               ? t("designSystemSetup.editTitle")
               : t("designSystemSetup.newTitle")}
@@ -573,7 +573,7 @@ export function DesignSystemSetup({
                             }
                             className={`text-left p-3 rounded-lg border cursor-pointer ${
                               selectedSystemId === ds.id
-                                ? "border-[#609FF8]/40 bg-[#609FF8]/5"
+                                ? "border-brand/40 bg-brand/5"
                                 : "border-border bg-accent hover:border-foreground/20"
                             }`}
                           >

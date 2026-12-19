@@ -195,7 +195,7 @@ export default function ImageGenPanel({
                   className={`relative w-10 h-10 rounded overflow-hidden border transition-all ${
                     disabled
                       ? "border-border opacity-25 grayscale"
-                      : "border-[#609FF8]/40"
+                      : "border-brand/40"
                   }`}
                 >
                   <img
@@ -215,7 +215,7 @@ export default function ImageGenPanel({
           value={prompt}
           onChange={(e) => setPrompt(e.target.value)}
           placeholder="Describe image (optional)..."
-          className="w-full h-16 bg-muted border border-border rounded-lg px-3 py-2 text-sm text-foreground placeholder:text-muted-foreground/70 outline-none focus:border-[#609FF8]/50 resize-none"
+          className="w-full h-16 bg-muted border border-border rounded-lg px-3 py-2 text-sm text-foreground placeholder:text-muted-foreground/70 outline-none focus:border-brand/50 resize-none"
           onKeyDown={(e) => {
             if (e.key === "Enter" && (e.metaKey || e.ctrlKey)) {
               e.preventDefault();
@@ -230,7 +230,7 @@ export default function ImageGenPanel({
             type="checkbox"
             checked={useAsBackground}
             onChange={(e) => setUseAsBackground(e.target.checked)}
-            className="accent-[#609FF8]"
+            className="accent-brand"
           />
           {t("raw.useAsBackground")}
         </label>
@@ -239,7 +239,7 @@ export default function ImageGenPanel({
         <button
           onClick={handleGenerate}
           disabled={generating}
-          className="w-full px-4 py-2 rounded-lg bg-[#609FF8] hover:bg-[#7AB2FA] disabled:opacity-70 disabled:cursor-not-allowed text-black text-sm font-medium transition-colors flex items-center justify-center gap-2"
+          className="w-full px-4 py-2 rounded-lg bg-brand hover:bg-brand-hover disabled:opacity-70 disabled:cursor-not-allowed text-brand-foreground text-sm font-medium transition-colors flex items-center justify-center gap-2"
         >
           {generating ? (
             <>

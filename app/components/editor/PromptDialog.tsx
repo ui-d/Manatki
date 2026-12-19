@@ -235,7 +235,7 @@ export default function PromptPopover({
                 onSkip();
                 onOpenChange(false);
               }}
-              className="cursor-pointer text-xs text-[#609FF8] hover:text-[#7AB2FA]"
+              className="cursor-pointer text-xs text-brand hover:text-brand-hover"
             >
               {skipLabel}
             </button>

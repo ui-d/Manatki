@@ -307,7 +307,7 @@ export function CanvasCommentPins({
           data-pin-mode-banner
           className="fixed top-16 left-1/2 -translate-x-1/2 z-50 flex items-center gap-2 rounded-full border border-border bg-popover px-3 py-1.5 shadow-lg pointer-events-none"
         >
-          <IconMessage className="w-3.5 h-3.5 text-[#609FF8]" />
+          <IconMessage className="w-3.5 h-3.5 text-brand" />
           <span className="text-[11px] text-foreground">
             {t("raw.pinDropHint")}
           </span>
@@ -346,7 +346,7 @@ export function CanvasCommentPins({
                   onClick={() => setActivePinId(pin.id)}
                   className={cn(
                     "absolute -translate-x-1/2 -translate-y-full -mt-1 flex items-center justify-center w-7 h-7 rounded-full rounded-bl-none shadow-lg cursor-pointer",
-                    "bg-[#609FF8] text-black hover:scale-110 transition-transform",
+                    "bg-brand text-brand-foreground hover:scale-110 transition-transform",
                   )}
                 >
                   <IconMessage className="w-3.5 h-3.5" />

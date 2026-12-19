@@ -257,7 +257,7 @@ export function BlockBubbleMenu({ editingEl }: BlockBubbleMenuProps) {
                 type="button"
                 onMouseDown={(e) => e.preventDefault()}
                 onClick={applyLink}
-                className="p-1 rounded hover:bg-accent text-[#609FF8]"
+                className="p-1 rounded hover:bg-accent text-brand"
               >
                 <IconCheck className="w-3.5 h-3.5" />
               </button>
@@ -306,7 +306,7 @@ function ToolbarButton({
           aria-label={tooltip}
           className={`p-1.5 rounded transition-colors ${
             active
-              ? "bg-[#609FF8]/20 text-[#609FF8]"
+              ? "bg-brand/20 text-brand"
               : "text-foreground/80 hover:bg-accent hover:text-foreground"
           }`}
         >

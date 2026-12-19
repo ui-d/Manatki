@@ -132,13 +132,13 @@ export default function ImageSearchPanel({
                 if (e.key === "Enter") handleSearch();
               }}
               placeholder={t("raw.searchImagesPlaceholder")}
-              className="w-full pl-8 pr-3 py-1.5 bg-muted border border-border rounded-lg text-sm text-foreground placeholder:text-muted-foreground/70 outline-none focus:border-[#609FF8]/50"
+              className="w-full pl-8 pr-3 py-1.5 bg-muted border border-border rounded-lg text-sm text-foreground placeholder:text-muted-foreground/70 outline-none focus:border-brand/50"
             />
           </div>
           <button
             onClick={handleSearch}
             disabled={loading || !query.trim()}
-            className="px-3 py-1.5 rounded-lg bg-[#609FF8] hover:bg-[#7AB2FA] disabled:opacity-50 text-black text-xs font-medium transition-colors"
+            className="px-3 py-1.5 rounded-lg bg-brand hover:bg-brand-hover disabled:opacity-50 text-brand-foreground text-xs font-medium transition-colors"
           >
             {loading ? (
               <IconLoader2 className="w-3.5 h-3.5 animate-spin" />
@@ -170,7 +170,7 @@ export default function ImageSearchPanel({
             {results.map((result, i) => (
               <Tooltip key={i}>
                 <TooltipTrigger asChild>
-                  <div className="relative group aspect-square rounded-md overflow-hidden border border-border bg-muted hover:ring-2 hover:ring-[#609FF8]/50 transition-all">
+                  <div className="relative group aspect-square rounded-md overflow-hidden border border-border bg-muted hover:ring-2 hover:ring-brand/50 transition-all">
                     <button
                       onClick={() => handleSelect(result.url)}
                       className="w-full h-full"

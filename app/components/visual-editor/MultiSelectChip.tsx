@@ -61,7 +61,7 @@ export function MultiSelectChip({
         pointerEvents: "auto",
       }}
     >
-      <span style={{ color: "#609FF8" }}>{count}</span>
+      <span style={{ color: "hsl(var(--canvas-accent))" }}>{count}</span>
       <span style={{ color: "rgba(255,255,255,0.85)" }}>
         {t("raw.selected")}
       </span>
@@ -74,7 +74,7 @@ export function MultiSelectChip({
           gap: 4,
           padding: "4px 10px",
           marginLeft: 4,
-          background: "#609FF8",
+          background: "hsl(var(--canvas-accent))",
           color: "#000",
           border: "none",
           borderRadius: 999,
