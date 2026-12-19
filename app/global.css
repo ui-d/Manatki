@@ -249,26 +249,23 @@ button[title="Open agent sidebar"] {
    markers) because coral only reaches ~3.7:1 on the cobalt ground;
    --landing-on-accent is the text color on coral fills. */
 .landing {
-  --landing-ink: #0d2ba4;
-  --landing-raised: #0a2187;
-  --landing-bone: #f5f2e8;
-  --landing-accent: #ff5a2b;
-  --landing-accent-strong: #e84a1d;
-  --landing-gold: #ffc145;
-  --landing-on-accent: #101433;
-  /* Contrast on --landing-ink: bone 10.5:1, gold 7.2:1, muted 5.5:1; coral
-     3.7:1 (large text and fills only, never small copy). On --landing-accent:
-     on-accent 5.4:1. */
-  --landing-muted: #aeb9e6;
-  --landing-line: #3a52c8;
+  /* Same palette as the home page ("/"): cobalt stage, white type, yellow
+     call to action. Token names are historical. */
+  --landing-ink: #243ce5;
+  --landing-raised: #1c31c9;
+  --landing-bone: #ffffff;
+  --landing-accent: #efff76;
+  --landing-accent-strong: #e2f45a;
+  --landing-gold: #efff76;
+  --landing-on-accent: #12131c;
+  /* Contrast on --landing-ink: bone 6.6:1, gold/accent 6.0:1, muted 5.3:1.
+     On --landing-accent: on-accent 17:1. */
+  --landing-muted: #dde2ff;
+  --landing-line: rgb(255 255 255 / 0.24);
 
   background-color: var(--landing-ink);
   color: var(--landing-bone);
-  font-family:
-    "Inter",
-    system-ui,
-    -apple-system,
-    sans-serif;
+  font-family: Arial, Helvetica, sans-serif;
 }
 
 .landing ::selection {
@@ -283,8 +280,9 @@ button[title="Open agent sidebar"] {
 }
 
 .landing-display {
-  font-family: "Poppins", sans-serif;
-  letter-spacing: -0.03em;
+  font-family: Arial, Helvetica, sans-serif;
+  font-weight: 600;
+  letter-spacing: -0.055em;
 }
 
 /* Monospaced eyebrows, section numbers, keys, and prompt examples — the

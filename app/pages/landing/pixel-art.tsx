@@ -10,11 +10,11 @@ import { cn } from "@/lib/utils";
  */
 
 const PIXEL_COLORS: Record<string, string> = {
-  G: "#FFC145", // gold
-  g: "#E89A2B", // gold shade
-  C: "#FF5A2B", // coral
-  P: "#F5F2E8", // paper
-  D: "#101433", // ink detail (eyes)
+  G: "#EFFF76", // yellow
+  g: "#C5D84A", // yellow shade
+  C: "#FFFFFF", // highlight
+  P: "#FFFFFF", // paper
+  D: "#12131C", // ink detail (eyes)
 };
 
 type Frame = readonly string[];

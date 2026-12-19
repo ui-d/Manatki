@@ -10,6 +10,9 @@ import type { SectionCopy } from "./landing-content";
 // (matches the fallback in actions/_app-url.ts).
 export const CANONICAL_ORIGIN = "https://manatki.xyz";
 
+const OG_IMAGE_ALT =
+  "Manatki home page: One prompt. A whole deck. A sample campaign cover sits beside the headline.";
+
 /**
  * Response headers for a marketing route.
  *
@@ -39,6 +42,8 @@ export function marketingMeta({
   return [
     { title },
     { name: "description", content: description },
+    { tagName: "link", rel: "canonical", href: `${CANONICAL_ORIGIN}${path}` },
+    { property: "og:site_name", content: "Manatki" },
     { property: "og:title", content: title },
     { property: "og:description", content: description },
     { property: "og:type", content: "website" },
@@ -46,10 +51,12 @@ export function marketingMeta({
     { property: "og:image", content: image },
     { property: "og:image:width", content: "1200" },
     { property: "og:image:height", content: "630" },
+    { property: "og:image:alt", content: OG_IMAGE_ALT },
     { name: "twitter:card", content: "summary_large_image" },
     { name: "twitter:title", content: title },
     { name: "twitter:description", content: description },
     { name: "twitter:image", content: image },
+    { name: "twitter:image:alt", content: OG_IMAGE_ALT },
   ];
 }
 

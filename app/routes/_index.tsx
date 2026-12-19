@@ -5,9 +5,9 @@ export const headers = marketingHeaders;
 
 export function meta() {
   return marketingMeta({
-    title: "Manatki — Free, open-source AI studio for decks and campaigns",
+    title: "Manatki — One prompt. A whole deck.",
     description:
-      "A free, open-source studio where an AI agent builds presentations and marketing campaigns with you — on your brand, with your own key. Google Slides, editable PPTX, and per-asset PNG export.",
+      "Manatki is a free, open-source AI design studio that turns your notes into editable slides and social graphics that match your brand. Bring your own key; export to PowerPoint, Google Slides, PDF and PNG.",
     path: "/",
   });
 }

@@ -3,9 +3,9 @@
  * (`loginHtml` on createAuthPlugin — full-document replacement; the
  * `macros` template is the first-party precedent for this seam).
  *
- * Design mirrors the marketing pages: the "cobalt stage" tokens from
- * `app/global.css` (.landing), Poppins/Inter self-hosted from /fonts, the
- * gold→coral ramp, and the pixel-art bundle of belongings. The page must stay
+ * Design mirrors the marketing home page: cobalt stage, white type, yellow
+ * call to action, the three-bar mark, and the serif-italic headline accent
+ * (same tokens as `.landing` in `app/global.css`). The page must stay
  * CDN-cacheable: no per-user server state — the signed-in check and the
  * return-path continuation both run client-side via the framework's
  * sign-in-journey inline script.
@@ -59,9 +59,9 @@ const BUNDLE_B = [
   "....gggg....",
 ];
 const PIXEL_COLORS: Record<string, string> = {
-  G: "#FFC145",
-  g: "#E89A2B",
-  D: "#101433",
+  G: "#EFFF76",
+  g: "#C5D84A",
+  D: "#12131C",
 };
 
 function pixelSvg(frame: string[], scale: number): string {
@@ -104,64 +104,68 @@ export function buildLoginHtml(): string {
 <html lang="en"><head>
 <meta charset="utf-8"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
-<title>Manatki — Sign in</title>
-<meta name="description" content="Sign in to Manatki, the free, open-source AI studio for decks and campaigns."/>
-<meta property="og:title" content="Manatki — Sign in"/>
-<meta property="og:description" content="Your next deck is one prompt away."/>
+<title>Sign in — Manatki</title>
+<meta name="description" content="Sign in to Manatki, the free, open-source AI design studio for decks and social graphics."/>
+<meta name="robots" content="noindex"/>
+<meta name="theme-color" content="#243CE5"/>
+<link rel="icon" type="image/svg+xml" href="/favicon.svg"/>
+<meta property="og:title" content="Sign in — Manatki"/>
+<meta property="og:description" content="One prompt. A whole deck."/>
+<meta property="og:image" content="https://manatki.xyz/landing/og.png"/>
 <style>
-@font-face{font-family:'Poppins';font-weight:400;font-display:swap;src:url('/fonts/poppins-latin-400-normal.woff2') format('woff2')}
-@font-face{font-family:'Poppins';font-weight:800;font-display:swap;src:url('/fonts/poppins-latin-800-normal.woff2') format('woff2')}
-@font-face{font-family:'InterVariable';font-weight:100 900;font-display:swap;src:url('/fonts/inter-latin-wght-normal.woff2') format('woff2')}
 :root{
-  --ink:#0d2ba4;--raised:#0a2187;--bone:#f5f2e8;--accent:#ff5a2b;
-  --accent-strong:#e84a1d;--gold:#ffc145;--on-accent:#101433;
-  --muted:#aeb9e6;--line:#3a52c8;
+  --ink:#243ce5;--raised:#1c31c9;--bone:#fff;--accent:#efff76;
+  --accent-strong:#e2f45a;--on-accent:#12131c;
+  --muted:#dde2ff;--line:rgb(255 255 255 / .24);
 }
 *{margin:0;padding:0;box-sizing:border-box}
-body{font-family:'InterVariable',system-ui,sans-serif;background:var(--ink);color:var(--bone);min-height:100vh;display:flex;align-items:center;justify-content:center;padding:24px}
-.wrap{display:grid;gap:56px;align-items:center;max-width:960px;width:100%}
+body{font-family:Arial,Helvetica,sans-serif;background:var(--ink) radial-gradient(120% 90% at 80% 100%,#3a50f5 0,transparent 60%);color:var(--bone);min-height:100vh;display:flex;align-items:center;justify-content:center;padding:24px}
+.wrap{display:grid;gap:56px;align-items:center;max-width:980px;width:100%}
 @media(min-width:880px){.wrap{grid-template-columns:1fr 400px}}
-.brand .mark{display:flex;align-items:center;gap:12px;font-family:'Poppins',sans-serif;font-weight:800;letter-spacing:.2em;text-transform:uppercase;font-size:15px}
-.brand .mark img{height:22px;display:block}
-.brand h1{font-family:'Poppins',sans-serif;font-weight:800;font-size:clamp(30px,4.5vw,44px);line-height:1.08;letter-spacing:-.02em;margin:26px 0 0}
-.brand h1 .ramp{background:linear-gradient(90deg,var(--gold),var(--accent));-webkit-background-clip:text;background-clip:text;color:transparent}
-.brand .tag{color:var(--muted);font-size:15px;line-height:1.6;margin-top:16px;max-width:38ch}
+.brand .mark{display:inline-flex;align-items:center;gap:8px;font-weight:600;letter-spacing:-.05em;font-size:26px;color:inherit;text-decoration:none}
+.brand .mark img{height:32px;display:block}
+.brand h1{font-weight:600;font-size:clamp(44px,6.4vw,72px);line-height:.98;letter-spacing:-.075em;margin:30px 0 0}
+.brand h1 em{font-family:"Times New Roman",Georgia,serif;font-weight:400;letter-spacing:-.065em;font-size:1.04em;box-shadow:inset 0 -.09em 0 var(--accent)}
+.brand .tag{color:var(--muted);font-size:17px;line-height:1.5;margin-top:22px;max-width:36ch}
 .brand ul{list-style:none;margin-top:26px;display:flex;flex-direction:column;gap:10px}
 .brand li{font-family:ui-monospace,'SF Mono',Menlo,monospace;font-size:12.5px;letter-spacing:.04em;color:var(--bone)}
-.brand li span{color:var(--gold);margin-right:10px}
+.brand li span{color:var(--accent);margin-right:10px}
 .bundle{position:relative;display:inline-block;margin-top:34px;animation:bob 4.5s ease-in-out infinite}
 .bundle .f2{position:absolute;inset:0;opacity:0;animation:fb .9s linear infinite}
 .bundle .f1{animation:fa .9s linear infinite}
 @keyframes fa{0%,49.9%{opacity:1}50%,100%{opacity:0}}
 @keyframes fb{0%,49.9%{opacity:0}50%,100%{opacity:1}}
 @keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-5px)}}
-.card{background:var(--raised);border:1px solid var(--line);border-radius:14px;padding:32px}
-.tabs{display:grid;grid-template-columns:1fr 1fr;gap:6px;background:var(--ink);border:1px solid var(--line);border-radius:9px;padding:4px;margin-bottom:22px}
-.tabs button{border:0;background:transparent;color:var(--muted);font:600 13px 'InterVariable',sans-serif;padding:8px;border-radius:6px;cursor:pointer}
-.tabs button[aria-selected="true"]{background:var(--raised);color:var(--bone)}
-label{display:block;font-size:13px;color:var(--muted);margin-bottom:6px}
-input{width:100%;padding:11px 12px;background:var(--ink);border:1px solid var(--line);border-radius:8px;color:var(--bone);font-size:14px;margin-bottom:16px;outline:none}
-input:focus{border-color:var(--gold)}
-.cta{width:100%;padding:12px;background:var(--accent);color:var(--on-accent);border:none;border-radius:8px;font:600 14px 'InterVariable',sans-serif;cursor:pointer}
+.card{background:#fff;color:#12131c;border-radius:22px;padding:30px;box-shadow:0 30px 70px -30px rgb(8 12 70 / .7)}
+.tabs{display:grid;grid-template-columns:1fr 1fr;gap:4px;background:#eef0fb;border-radius:999px;padding:4px;margin-bottom:22px}
+.tabs button{border:0;background:transparent;color:#4b4e63;font:600 14px Arial,Helvetica,sans-serif;padding:9px;border-radius:999px;cursor:pointer}
+.tabs button[aria-selected="true"]{background:#fff;color:#12131c;box-shadow:0 1px 3px rgb(18 19 28 / .18)}
+label{display:block;font-size:13px;font-weight:600;color:#393c52;margin-bottom:6px}
+input{width:100%;padding:12px 14px;background:#fff;border:1px solid #cfd3e6;border-radius:12px;color:#12131c;font:15px Arial,Helvetica,sans-serif;margin-bottom:16px;outline:none}
+input::placeholder{color:#6c7086}
+input:focus{border-color:var(--ink);box-shadow:0 0 0 3px rgb(36 60 229 / .18)}
+.cta{width:100%;padding:14px;background:var(--accent);color:var(--on-accent);border:none;border-radius:999px;font:600 15px Arial,Helvetica,sans-serif;cursor:pointer}
 .cta:hover{background:var(--accent-strong)}
 .cta:disabled{opacity:.55;cursor:not-allowed}
-.social{width:100%;padding:11px;background:transparent;border:1px solid var(--line);border-radius:8px;color:var(--bone);font:500 14px 'InterVariable',sans-serif;cursor:pointer;margin-bottom:10px}
-.social:hover{border-color:var(--muted)}
-.divider{display:flex;align-items:center;gap:12px;color:var(--muted);font-size:11px;text-transform:uppercase;letter-spacing:.08em;margin:16px 0}
-.divider::before,.divider::after{content:'';flex:1;height:1px;background:var(--line)}
+.social{width:100%;padding:13px;background:#12131c;border:none;border-radius:999px;color:#fff;font:600 15px Arial,Helvetica,sans-serif;cursor:pointer;margin-bottom:10px}
+.social:hover{background:#2a2c3d}
+.social:disabled{opacity:.6;cursor:not-allowed}
+.divider{display:flex;align-items:center;gap:12px;color:#5a5e75;font-size:11px;text-transform:uppercase;letter-spacing:.08em;margin:16px 0}
+.divider::before,.divider::after{content:'';flex:1;height:1px;background:#dedfe8}
 .aux{margin-top:14px;text-align:center;font-size:13px}
-.aux a{color:var(--gold);text-decoration:none;cursor:pointer}
+.aux a{color:var(--ink);font-weight:600;text-decoration:none;cursor:pointer}
 .aux a:hover{text-decoration:underline}
 .msg{font-size:13px;margin-top:14px;display:none;line-height:1.5}
-.msg.err{color:#ffb4a1}
-.msg.ok{color:var(--gold)}
-:focus-visible{outline:2px solid var(--accent);outline-offset:2px;border-radius:3px}
-@media(prefers-reduced-motion:reduce){.manatee,.bundle .f1,.bundle .f2{animation:none}}
+.msg.err{color:#b3261e}
+.msg.ok{color:#1b6b3a}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px;border-radius:6px}
+.card :focus-visible{outline-color:var(--ink)}
+@media(prefers-reduced-motion:reduce){.bundle,.bundle .f1,.bundle .f2{animation:none}}
 </style></head><body>
 <div class="wrap">
   <div class="brand">
-    <p class="mark"><img src="/manatki-icon.svg" alt=""/>Manatki</p>
-    <h1>Your next deck is <span class="ramp">one prompt</span> away.</h1>
+    <a class="mark" href="/"><img src="/manatki-icon.svg" alt=""/>Manatki</a>
+    <h1>One prompt.<br/><em>A whole deck.</em></h1>
     <p class="tag">Free and open source. Bring your own OpenAI key — no plans, no seats, no bill.</p>
     <ul>
 ${features}

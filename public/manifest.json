@@ -1,11 +1,11 @@
 {
   "name": "Manatki",
   "short_name": "Manatki",
-  "description": "AI marketing asset and presentation studio",
+  "description": "Open-source AI design studio for presentations and social graphics",
   "start_url": ".",
   "display": "standalone",
-  "background_color": "#0D2BA4",
-  "theme_color": "#0D2BA4",
+  "background_color": "#243CE5",
+  "theme_color": "#243CE5",
   "icons": [
     {
       "src": "icon-192.svg",
