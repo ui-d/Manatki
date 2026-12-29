@@ -2113,6 +2113,10 @@
 .mk-home footer p {
   max-width: 220px;
 }
+.mk-home footer p a {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
 @media (min-width: 851px) and (max-width: 1080px) {
   .mk-home nav {
     gap: 18px;

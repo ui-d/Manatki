@@ -689,6 +689,9 @@ function Footer() {
             Manatki
           </a>
           <p>Open-source presentations and social graphics.</p>
+          <p>
+            Built by <a href="https://letdawid.work">Dawid Nawrocki</a>
+          </p>
         </div>
         <div>
           <b>Explore</b>
